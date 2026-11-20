@@ -4,37 +4,32 @@
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=header" alt="header"/> 
 
-<p align="center">
+<div align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4000&pause=800&color=D9BED1&center=true&vCenter=true&width=500&lines=Seja+Bem+Vindo(a)!;" 
+      src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4000&pause=800&color=D9BED1&center=true&vCenter=true&width=500&lines=Seja+Bem+Vindo(a)!;" 
   />
-</p>
+</div>
 
 Me chamo Victor, tenho 18 anos e sou estudante de programação. Atualmente, estou fazendo o curso de Técnico em Informática no IFPR. Gosto de surfar e tocar guitarra no meu tempo livre.
 
-<h2 align="center"> 🚀 Tecnologias </h2>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,php,laravel,mysql" />
-  </a>
-</p>
+## 🚀 Tecnologias
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=php,laravel,html,css,c,postgres,mysql" />
+</a>
 
-<h2 align="center"> ⚒️ Ferramentas </h2>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,git,github" />
-  </a>
-</p>
 
-<h2 align="center"> 📕 Aprendendo </h2>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,bash" />
-  </a>
-</p>
+## ⚒️ Ferramentas
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,bash" />
+</a>
 
-<h2> 📫 Contato </h2> 
-<h3> ✉️ victor.pecine.marquespr@gmail.com </h3>
+## 📕 Aprendendo
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=linux" />
+</a>
+
+## 📫 Contato 
+✉️ **victor.pecine.marquespr@gmail.com**
 
 <!--
   Obrigado por ler até aqui!
