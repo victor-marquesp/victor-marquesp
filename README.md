@@ -20,12 +20,12 @@ Me chamo Victor, tenho 18 anos e sou estudante de programação. Atualmente, est
 
 ## ⚒️ Ferramentas
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,bash" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
 </a>
 
 ## 📕 Aprendendo
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux" />
+  <img src="https://skillicons.dev/icons?i=bash,linux" />
 </a>
 
 ## 📫 Contato 
